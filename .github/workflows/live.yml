@@ -1,0 +1,32 @@
+# Reads the song and the tide twice an hour, and commits README.md only when a line changed.
+name: live
+on:
+  schedule:
+    - cron: "7,37 * * * *" # GitHub runs late at the full hour, when most schedules start
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency: live
+
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write # to push README.md, and nothing else
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Read the song and the tide
+        run: python3 live.py
+        env:
+          SPOTIFY_CLIENT_ID: ${{ secrets.SPOTIFY_CLIENT_ID }}
+          SPOTIFY_CLIENT_SECRET: ${{ secrets.SPOTIFY_CLIENT_SECRET }}
+          SPOTIFY_REFRESH_TOKEN: ${{ secrets.SPOTIFY_REFRESH_TOKEN }}
+      - name: Commit when a line changed
+        run: |
+          git diff --quiet -- README.md && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit --quiet --message "Update the live branch" -- README.md
+          git push --quiet
