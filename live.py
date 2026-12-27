@@ -74,7 +74,10 @@ def song(keys):
     now = ask(f"{PLAYER}/currently-playing", headers) or {}
     words, track = "playing", now.get("item")
     if not (now.get("is_playing") and now.get("currently_playing_type") == "track" and track):
-        words, track = "last played", ask(f"{PLAYER}/recently-played?limit=1", headers)["items"][0]["track"]
+        played = (ask(f"{PLAYER}/recently-played?limit=1", headers) or {}).get("items")
+        if not played:
+            return None  # nothing yet, or only podcasts
+        words, track = "last played", played[0]["track"]
     title = html.escape(plain(f"{track['name']}, {track['artists'][0]['name']}"))
     # A file from his own disk has no page on Spotify, so its title stands without a link.
     if re.fullmatch(r"[A-Za-z0-9]{22}", track.get("id") or ""):
@@ -171,7 +174,7 @@ def connect():
         sys.exit("Spotify gave no permission. Nothing was saved.")
     try:
         spotify_token(keys, {"grant_type": "authorization_code", "code": codes[0], "redirect_uri": CALLBACK})
-        line = song(keys)[0]
+        line = (song(keys) or ["nothing played yet"])[0]
     except Exception as fault:
         sys.exit(f"Spotify refused the keys: {type(fault).__name__} {getattr(fault, 'code', '')}. Nothing was saved.")
     for key in KEYS:
