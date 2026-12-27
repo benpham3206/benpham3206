@@ -72,9 +72,9 @@ def song(keys):
     token = spotify_token(keys, {"grant_type": "refresh_token", "refresh_token": keys["SPOTIFY_REFRESH_TOKEN"]})
     headers = {"Authorization": f"Bearer {token}"}
     now = ask(f"{PLAYER}/currently-playing", headers) or {}
-    words, track = "playing on Spotify", now.get("item")
+    words, track = "playing", now.get("item")
     if not (now.get("is_playing") and now.get("currently_playing_type") == "track" and track):
-        words, track = "last on Spotify", ask(f"{PLAYER}/recently-played?limit=1", headers)["items"][0]["track"]
+        words, track = "last played", ask(f"{PLAYER}/recently-played?limit=1", headers)["items"][0]["track"]
     title = html.escape(plain(f"{track['name']}, {track['artists'][0]['name']}"))
     # A file from his own disk has no page on Spotify, so its title stands without a link.
     if re.fullmatch(r"[A-Za-z0-9]{22}", track.get("id") or ""):
@@ -91,7 +91,7 @@ def tide(_keys):
     change = sum(heights[-3:]) / 3 - sum(heights[:3]) / 3
     way = "turning" if abs(change) < 0.1 else "rising" if change > 0 else "falling"
     when = datetime.strptime(points[-1][0], "%Y-%m-%d %H:%M").replace(tzinfo=UTC)
-    return f"tide at Monterey: {way}, {heights[-1]:.1f} ft", when
+    return f"monterey tide: {way}, {heights[-1]:.1f} ft", when
 
 
 def clock(when):
