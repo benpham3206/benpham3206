@@ -2,8 +2,8 @@
 
 <pre>
 ben pham
-├── live<!-- live:start --> — Dec 27, 10:33 am
-│   └── monterey tide: rising, 5.7 ft<!-- tide 2026-12-27T18:24:00+00:00 -->
+├── live<!-- live:start --> — Dec 27, 2:37 pm
+│   └── monterey tide: falling, 5.0 ft<!-- tide 2026-12-27T22:30:00+00:00 -->
 <!-- live:end -->├── now
 │   ├── dyson-style task lamp + robot arm, in simulation (ref: <a href="https://github.com/stevenbennett/Open-Task-Light">Open Task Light</a>)
 │   ├── <a href="https://github.com/benpham3206/tesla-semi-sim">tesla-semi-sim</a> — browser game: couple, drive, dock
