@@ -2,37 +2,33 @@
 
 <pre>
 ben pham
-├── next
-│   └── exploring: dyson-style task lamp + end effector (ref: <a href="https://github.com/stevenbennett/Open-Task-Light">Open Task Light</a>)
-├── 2026
-│   ├── oct
-│   │   ├── <a href="https://github.com/benpham3206/principles">principles</a> — Axioms, principles, and taste for agents and people, in any medium.
-│   │   ├── <a href="https://github.com/benpham3206/engineering-notebook-template">engineering-notebook-template</a> — A template for engineering projects.
-│   │   ├── <a href="https://github.com/benpham3206/benpham3206.github.io">benpham3206.github.io</a> — Personal site: liquid-glass world with Dew, a glass-orb mascot.
-│   │   ├── <a href="https://github.com/benpham3206/engineering">engineering</a> — A timeless engineering reference.
-│   │   ├── <a href="https://github.com/benpham3206/biomechanics">biomechanics</a> — A local calisthenics progression framework for a complete beginner.
-│   │   ├── <a href="https://github.com/benpham3206/ion">ion</a> — A desk lamp with the clear-glass feel of Pocari Sweat.
-│   │   ├── <a href="https://github.com/benpham3206/lidar-viewer">lidar-viewer</a> — iPhone/iPad LiDAR depth capture streaming to a local web hub.
-│   │   ├── <a href="https://github.com/benpham3206/tesla-semi-sim">tesla-semi-sim</a> — A phone-playable browser delivery simulation: couple, drive, dock.
-│   │   ├── <a href="https://github.com/benpham3206/tides">tides</a> — A journal Clawd keeps on the shore.
-│   │   └── <a href="https://github.com/benpham3206/live-stems">live-stems</a> — A local, live stem splitter running on your M-Series Mac.
-│   ├── sept
-│   │   ├── <a href="https://github.com/benpham3206/Agent37">Agent37</a> — A Minecraft harness for AI agents to learn new skills and imitate player examples.
-│   │   ├── <a href="https://github.com/benpham3206/chasm">chasm</a> — A split, Alice layout keyboard inspired by the QK Alice Duo.
-│   │   ├── <a href="https://github.com/benpham3206/app-workshop">app-workshop</a> — A product-neutral Apple app workshop and ecosystem scaffold.
-│   │   ├── <a href="https://github.com/benpham3206/touchbar-buddies">touchbar-buddies</a> — Clawd and the Codex pet live in your MacBook Pro Touch Bar.
-│   │   ├── <a href="https://github.com/benpham3206/agent-engineering">agent-engineering</a> (archived) — Self-generating, language-neutral repository standard for humans and coding agents.
-│   │   └── <a href="https://github.com/benpham3206/Agent-37">Agent-37</a> — A continually learning, long-horizon harness built for Minecraft.
-│   ├── aug
-│   │   └── <a href="https://github.com/benpham3206/hey-computer">hey-computer</a> — Hands-free wake word, Grok dictation, CUA actions, and spoken results for Windows.
-│   ├── jul
-│   │   ├── <a href="https://github.com/benpham3206/Simon">Simon</a> — A Simon Game for the Circuit Playground Express.
-│   │   ├── <a href="https://github.com/benpham3206/an-atlas-of-the-collatz-conjecture">an-atlas-of-the-collatz-conjecture</a> — A map of the 3n+1 problem with an original theorem on first-return (fold) behavior.
-│   │   ├── <a href="https://github.com/benpham3206/clap2wake">clap2wake</a> — Clap twice to wake your display and twice again to sleep it.
-│   │   └── <a href="https://github.com/benpham3206/pointer">pointer</a> — Control a Mac pointer and keyboard from iPhone or Apple Watch.
-│   └── apr
-│       └── <a href="https://github.com/benpham3206/cadence">cadence</a> — A minimalist typing interface built on keybr and monkeytype.
+├── now
+│   ├── robot lamp arm — a one-armed house robot shaped like an <a href="https://github.com/stevenbennett/Open-Task-Light">Open Task Light</a>, in simulation
+│   ├── <a href="https://github.com/benpham3206/tesla-semi-sim">tesla-semi-sim</a> — couple a trailer, drive, and dock it in the browser (fan-made)
+│   ├── <a href="https://github.com/benpham3206/live-stems">live-stems</a> — mute the vocals, drums, or bass of any Mac app as it plays
+│   ├── <a href="https://github.com/benpham3206/touchbar-buddies">touchbar-buddies</a> — Clawd and the Codex pet live in your MacBook Pro's Touch Bar
+│   ├── <a href="https://github.com/benpham3206/hey-computer">hey-computer</a> — say “hey computer”, and a Windows PC does what you ask
+│   ├── <a href="https://github.com/benpham3206/app-workshop">app-workshop</a> — starts a native Apple app from one file
+│   └── <a href="https://github.com/benpham3206/an-atlas-of-the-collatz-conjecture">an-atlas-of-the-collatz-conjecture</a> — a map of the 3n + 1 problem, still open
+├── live<!-- live:start --> — Dec 27, 9:56 am
+│   ├── tide at Monterey: rising, 5.3 ft<!-- tide 2026-12-27T17:48:00+00:00 -->
+│   └── 1 commit today in 1 public project<!-- commits 2026-12-27T17:56:14+00:00 -->
+<!-- live:end -->├── 2026
+│   ├── <a href="https://github.com/benpham3206/principles">principles</a> — skills for agents and the people who work with them
+│   ├── <a href="https://github.com/benpham3206/engineering-notebook-template">engineering-notebook-template</a> — a dated notebook for one engineering project
+│   ├── <a href="https://github.com/benpham3206/engineering">engineering</a> — what I learned studying mechanical engineering at SJSU
+│   ├── <a href="https://github.com/benpham3206/biomechanics">biomechanics</a> — push-up progressions for a complete beginner
+│   ├── <a href="https://github.com/benpham3206/benpham3206.github.io">benpham3206.github.io</a> — my site, with Dew, a glass orb you can play with
+│   ├── <a href="https://github.com/benpham3206/ion">ion</a> — a desk lamp like clear glass, in design
+│   ├── <a href="https://github.com/benpham3206/lidar-viewer">lidar-viewer</a> — iPhone and iPad depth, live on a local web page
+│   ├── <a href="https://github.com/benpham3206/tides">tides</a> — a journal Clawd keeps on the shore
+│   ├── <a href="https://github.com/benpham3206/chasm">chasm</a> — a split, Alice layout keyboard, in design
+│   ├── <a href="https://github.com/benpham3206/Agent37">Agent37</a> — a Minecraft harness for AI agents to learn from players
+│   ├── <a href="https://github.com/benpham3206/Agent-37">Agent-37</a> — records people fighting in Minecraft to train a bot
+│   ├── <a href="https://github.com/benpham3206/Simon">Simon</a> — a Simon game for the Circuit Playground Express
+│   ├── <a href="https://github.com/benpham3206/clap2wake">clap2wake</a> — clap twice to wake your display, twice again to sleep it
+│   ├── <a href="https://github.com/benpham3206/pointer">pointer</a> — control a Mac pointer from an iPhone or Apple Watch
+│   └── <a href="https://github.com/benpham3206/cadence">cadence</a> — a typing trainer for people who are already fast
 └── 2025
-    └── dec
-        └── <a href="https://github.com/benpham3206/pac-man-scanner">pac-man-scanner</a> — A Scanner Sombre-inspired reimagining of classic PAC-MAN.
+    └── <a href="https://github.com/benpham3206/pac-man-scanner">pac-man-scanner</a> — PAC-MAN in the dark, seen only by lidar
 </pre>
