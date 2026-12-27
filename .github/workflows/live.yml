@@ -1,4 +1,4 @@
-# Reads the song, the tide, and today's commits twice an hour, and commits README.md only when a line changed.
+# Reads the song and the tide twice an hour, and commits README.md only when a line changed.
 name: live
 on:
   schedule:
@@ -17,10 +17,9 @@ jobs:
       contents: write # to push README.md, and nothing else
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - name: Read the three sources
+      - name: Read the song and the tide
         run: python3 live.py
         env:
-          GITHUB_TOKEN: ${{ github.token }} # only for a higher limit on GitHub's search
           SPOTIFY_CLIENT_ID: ${{ secrets.SPOTIFY_CLIENT_ID }}
           SPOTIFY_CLIENT_SECRET: ${{ secrets.SPOTIFY_CLIENT_SECRET }}
           SPOTIFY_REFRESH_TOKEN: ${{ secrets.SPOTIFY_REFRESH_TOKEN }}

@@ -1,6 +1,6 @@
-"""Keep the `live` branch of the tree in README.md true: the song, the tide, and today's commits.
+"""Keep the `live` branch of the tree in README.md true: the song and the tide.
 
-    python3 live.py            read the three sources and rewrite the text between the two markers
+    python3 live.py            read both sources and rewrite the text between the two markers
     python3 live.py connect    give this repository its Spotify keys (once, then every six months)
 
 A source that does not answer keeps its last line. A line says when it was read once that is
@@ -33,7 +33,6 @@ START, END = "<!-- live:start -->", "<!-- live:end -->"
 MONTEREY = ZoneInfo("America/Los_Angeles")
 TIDE = ("https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=9413450&product=water_level"
         "&datum=MLLW&units=english&time_zone=gmt&format=json&range=1")
-GITHUB = "https://api.github.com/search/commits"
 ACCOUNTS, PLAYER = "https://accounts.spotify.com", "https://api.spotify.com/v1/me/player"
 KEYS = ("SPOTIFY_CLIENT_ID", "SPOTIFY_CLIENT_SECRET", "SPOTIFY_REFRESH_TOKEN")
 SCOPES = "user-read-currently-playing user-read-recently-played"
@@ -95,26 +94,6 @@ def tide(_keys):
     return f"tide at Monterey: {way}, {heights[-1]:.1f} ft", when
 
 
-def commits(keys):
-    now = datetime.now(MONTEREY)
-    midnight = now.replace(hour=0, minute=0, second=0, microsecond=0).isoformat()
-    headers = {"Authorization": f"Bearer {keys['GITHUB_TOKEN']}"} if keys.get("GITHUB_TOKEN") else {}
-    found = []
-    for page in range(1, 11):
-        query = {"q": f"author:benpham3206 is:public author-date:>={midnight}", "per_page": 100, "page": page}
-        answer = ask(f"{GITHUB}?{urllib.parse.urlencode(query)}", headers)
-        found += answer["items"]
-        if len(found) >= answer["total_count"] or not answer["items"]:
-            break
-    if answer["incomplete_results"] or len(found) != answer["total_count"]:
-        raise ValueError("GitHub listed only a part")
-    if not found:
-        return "no public commits yet today", now
-    projects = len({commit["repository"]["full_name"] for commit in found})
-    return (f"{len(found)} commit{'s' * (len(found) > 1)} today in "
-            f"{projects} public project{'s' * (projects > 1)}"), now
-
-
 def clock(when):
     when = when.astimezone(MONTEREY)
     return f"{when:%b} {when.day}, {when.hour % 12 or 12}:{when:%M} {'am' if when.hour < 12 else 'pm'}"
@@ -125,7 +104,7 @@ def branch(old, keys, now):
     known = {name: (text, datetime.fromisoformat(when))
              for text, name, when in re.findall(r"── (.*?)<!-- (\w+) (\S+) -->", old)}
     lines = []
-    for source in (song, tide, commits):
+    for source in (song, tide):
         name = source.__name__
         try:
             line = source(keys)

@@ -11,8 +11,7 @@ ben pham
 │   ├── <a href="https://github.com/benpham3206/app-workshop">app-workshop</a> — starts a native Apple app from one file
 │   └── <a href="https://github.com/benpham3206/an-atlas-of-the-collatz-conjecture">an-atlas-of-the-collatz-conjecture</a> — a map of the 3n + 1 problem, still open
 ├── live<!-- live:start --> — Dec 27, 9:56 am
-│   ├── tide at Monterey: rising, 5.3 ft<!-- tide 2026-12-27T17:48:00+00:00 -->
-│   └── 1 commit today in 1 public project<!-- commits 2026-12-27T17:56:14+00:00 -->
+│   └── tide at Monterey: rising, 5.3 ft<!-- tide 2026-12-27T17:48:00+00:00 -->
 <!-- live:end -->├── 2026
 │   ├── <a href="https://github.com/benpham3206/principles">principles</a> — skills for agents and the people who work with them
 │   ├── <a href="https://github.com/benpham3206/engineering-notebook-template">engineering-notebook-template</a> — a dated notebook for one engineering project
