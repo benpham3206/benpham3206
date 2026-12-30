@@ -1,4 +1,4 @@
-# Reads the song and the tide twice an hour, and commits README.md only when a line changed.
+# Reads the song and the tide when the home Mac asks (every 10 minutes) or on the timer below, and commits README.md only when a line changed.
 name: live
 on:
   schedule:
