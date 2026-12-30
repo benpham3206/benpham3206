@@ -72,12 +72,12 @@ def song(keys):
     token = spotify_token(keys, {"grant_type": "refresh_token", "refresh_token": keys["SPOTIFY_REFRESH_TOKEN"]})
     headers = {"Authorization": f"Bearer {token}"}
     now = ask(f"{PLAYER}/currently-playing", headers) or {}
-    words, track = "now playing: ", now.get("item")
+    words, track = "now playing ♪: ", now.get("item")
     if not (now.get("is_playing") and now.get("currently_playing_type") == "track" and track):
         played = (ask(f"{PLAYER}/recently-played?limit=1", headers) or {}).get("items")
         if not played:
-            return "now playing: nothing", datetime.now(UTC)  # no song yet, or only podcasts
-        words, track = "now playing: nothing, last was ", played[0]["track"]
+            return "now playing ♪: nothing", datetime.now(UTC)  # no song yet, or only podcasts
+        words, track = "now playing ♪: nothing, last was ", played[0]["track"]
     title = html.escape(plain(f"{track['name']}, {track['artists'][0]['name']}"))
     # A file from his own disk has no page on Spotify, so its title stands without a link.
     if re.fullmatch(r"[A-Za-z0-9]{22}", track.get("id") or ""):
