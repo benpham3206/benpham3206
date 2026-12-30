@@ -2,8 +2,9 @@
 
 <pre>
 ben pham
-├── live<!-- live:start --> — Dec 30, 9:15 am
-│   └── monterey tide: falling, 3.5 ft<!-- tide 2026-12-30T17:06:00+00:00 -->
+├── live<!-- live:start --> — Dec 30, 11:49 am
+│   ├── playing: <a href="https://open.spotify.com/track/0XWf8CRB6IptewumZDi5b6">WANTCHU, keshi</a><!-- song 2026-12-30T19:49:05+00:00 -->
+│   └── monterey tide: falling, 3.5 ft<!-- tide 2026-12-30T17:06:00+00:00 -->, read Dec 30, 9:06 am
 <!-- live:end -->├── now
 │   ├── dyson-style task lamp + robot arm, in simulation (ref: <a href="https://github.com/stevenbennett/Open-Task-Light">Open Task Light</a>)
 │   ├── <a href="https://github.com/benpham3206/tesla-semi-sim">tesla-semi-sim</a> — browser game: couple, drive, dock
