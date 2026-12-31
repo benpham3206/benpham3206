@@ -2,9 +2,9 @@
 
 <pre>
 ben pham
-├── live<!-- live:start --> — Dec 30, 8:45 pm
-│   ├── now playing ♫: nothing, last was <a href="https://open.spotify.com/track/2Rvhjn78vg0rnuBHCdtz9P">Why Georgia - Live at the Nokia Theatre, Los Angeles, CA -…</a><!-- song 2026-12-31T04:45:54+00:00 -->
-│   └── monterey tide: falling, 2.8 ft<!-- tide 2026-12-31T04:36:00+00:00 -->
+├── live<!-- live:start --> — Dec 30, 8:55 pm
+│   ├── now playing ♫: nothing, last was <a href="https://open.spotify.com/track/2Rvhjn78vg0rnuBHCdtz9P">Why Georgia - Live at the Nokia Theatre, Los Angeles, CA -…</a><!-- song 2026-12-31T04:55:47+00:00 -->
+│   └── monterey tide: falling, 2.7 ft<!-- tide 2026-12-31T04:48:00+00:00 -->
 <!-- live:end -->├── now
 │   ├── dyson-style task lamp + robot arm, in simulation (ref: <a href="https://github.com/stevenbennett/Open-Task-Light">Open Task Light</a>)
 │   ├── <a href="https://github.com/benpham3206/tesla-semi-sim">tesla-semi-sim</a> — browser game: couple, drive, dock
