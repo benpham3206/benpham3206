@@ -2,9 +2,9 @@
 
 <pre>
 ben pham
-├── live<!-- live:start --> — Dec 31, 12:16 am
-│   ├── now playing ♫: nothing, last was <a href="https://open.spotify.com/track/5OCJzvD7sykQEKHH7qAC3C">God is a woman, Ariana Grande</a><!-- song 2026-12-31T08:16:23+00:00 -->
-│   └── monterey tide: rising, 3.7 ft<!-- tide 2026-12-31T08:06:00+00:00 -->
+├── live<!-- live:start --> — Dec 31, 12:26 am
+│   ├── now playing ♫: nothing, last was <a href="https://open.spotify.com/track/5OCJzvD7sykQEKHH7qAC3C">God is a woman, Ariana Grande</a><!-- song 2026-12-31T08:26:28+00:00 -->
+│   └── monterey tide: rising, 3.9 ft<!-- tide 2026-12-31T08:18:00+00:00 -->
 <!-- live:end -->├── now
 │   ├── dyson-style task lamp + robot arm, in simulation (ref: <a href="https://github.com/stevenbennett/Open-Task-Light">Open Task Light</a>)
 │   ├── <a href="https://github.com/benpham3206/tesla-semi-sim">tesla-semi-sim</a> — browser game: couple, drive, dock
