@@ -2,9 +2,9 @@
 
 <pre>
 ben pham
-├── live<!-- live:start --> — Dec 30, 11:56 pm
-│   ├── now playing ♫: nothing, last was <a href="https://open.spotify.com/track/34D5CH3DKBGpAj8ktFOAUH">Dandelion, Ella Langley</a><!-- song 2026-12-31T07:56:19+00:00 -->
-│   └── monterey tide: rising, 3.5 ft<!-- tide 2026-12-31T07:48:00+00:00 -->
+├── live<!-- live:start --> — Dec 31, 12:06 am
+│   ├── now playing ♫: nothing, last was <a href="https://open.spotify.com/track/34D5CH3DKBGpAj8ktFOAUH">Dandelion, Ella Langley</a><!-- song 2026-12-31T08:06:21+00:00 -->
+│   └── monterey tide: rising, 3.7 ft<!-- tide 2026-12-31T08:00:00+00:00 -->
 <!-- live:end -->├── now
 │   ├── dyson-style task lamp + robot arm, in simulation (ref: <a href="https://github.com/stevenbennett/Open-Task-Light">Open Task Light</a>)
 │   ├── <a href="https://github.com/benpham3206/tesla-semi-sim">tesla-semi-sim</a> — browser game: couple, drive, dock
