@@ -2,8 +2,8 @@
 
 <pre>
 ben pham
-├── live<!-- live:start --> — Dec 31, 12:07 pm
-│   ├── now playing ♫: nothing, last was <a href="https://open.spotify.com/track/0mNzElhEofvgMWAJoOA4q9">Pour Me A Drink (Feat. Blake Shelton), Post Malone</a><!-- song 2026-12-31T20:07:15+00:00 -->
+├── live<!-- live:start --> — Dec 31, 12:09 pm
+│   ├── now playing ♫: <a href="https://open.spotify.com/track/5BaQraXvq640QScFPMYoEz">Inside Out, keshi</a><!-- song 2026-12-31T20:09:45+00:00 -->
 │   └── monterey tide: turning, 2.5 ft<!-- tide 2026-12-31T20:00:00+00:00 -->
 <!-- live:end -->├── now
 │   ├── dyson-style task lamp + robot arm, in simulation (ref: <a href="https://github.com/stevenbennett/Open-Task-Light">Open Task Light</a>)
