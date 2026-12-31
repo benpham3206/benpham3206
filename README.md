@@ -2,8 +2,8 @@
 
 <pre>
 ben pham
-├── live<!-- live:start --> — Dec 30, 10:26 pm
-│   ├── now playing ♫: nothing, last was <a href="https://open.spotify.com/track/3vKaJ5bmntN1zgcAE8jweF">Froggy Went A Courtin&#x27; - Intro, Ella Langley</a><!-- song 2026-12-31T06:26:04+00:00 -->
+├── live<!-- live:start --> — Dec 30, 10:36 pm
+│   ├── now playing ♫: <a href="https://open.spotify.com/track/27UQUnxpR2e8zrrMUVcbc9">iffy iffy, LE SSERAFIM</a><!-- song 2026-12-31T06:36:13+00:00 -->
 │   └── monterey tide: turning, 2.8 ft<!-- tide 2026-12-31T06:18:00+00:00 -->
 <!-- live:end -->├── now
 │   ├── dyson-style task lamp + robot arm, in simulation (ref: <a href="https://github.com/stevenbennett/Open-Task-Light">Open Task Light</a>)
