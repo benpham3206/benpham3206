@@ -2,9 +2,9 @@
 
 <pre>
 ben pham
-├── live<!-- live:start --> — Dec 30, 4:54 pm
-│   ├── now playing ♫: <a href="https://open.spotify.com/track/6Qyc6fS4DsZjB2mRW9DsQs">Iris, The Goo Goo Dolls</a><!-- song 2026-12-31T00:54:59+00:00 -->
-│   └── monterey tide: falling, 4.7 ft<!-- tide 2026-12-31T00:48:00+00:00 -->
+├── live<!-- live:start --> — Dec 30, 5:05 pm
+│   ├── now playing ♫: <a href="https://open.spotify.com/track/0eaVIYo2zeOaGJeqZ5TwYz">No Pole, Don Toliver</a><!-- song 2026-12-31T01:05:01+00:00 -->
+│   └── monterey tide: falling, 4.6 ft<!-- tide 2026-12-31T01:00:00+00:00 -->
 <!-- live:end -->├── now
 │   ├── dyson-style task lamp + robot arm, in simulation (ref: <a href="https://github.com/stevenbennett/Open-Task-Light">Open Task Light</a>)
 │   ├── <a href="https://github.com/benpham3206/tesla-semi-sim">tesla-semi-sim</a> — browser game: couple, drive, dock
