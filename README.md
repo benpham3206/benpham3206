@@ -2,8 +2,8 @@
 
 <pre>
 ben pham
-├── live<!-- live:start --> — Dec 30, 8:25 pm
-│   ├── now playing ♫: <a href="https://open.spotify.com/track/40K7Rt4WjvrugPLLosKwk9">Weston Super Mare, glaive</a><!-- song 2026-12-31T04:25:41+00:00 -->
+├── live<!-- live:start --> — Dec 30, 8:35 pm
+│   ├── now playing ♫: <a href="https://open.spotify.com/track/2aST6n3igBIOhdoCZQcmmX">Moon So High, Remi Wolf</a><!-- song 2026-12-31T04:35:43+00:00 -->
 │   └── monterey tide: falling, 2.9 ft<!-- tide 2026-12-31T04:18:00+00:00 -->
 <!-- live:end -->├── now
 │   ├── dyson-style task lamp + robot arm, in simulation (ref: <a href="https://github.com/stevenbennett/Open-Task-Light">Open Task Light</a>)
