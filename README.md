@@ -2,9 +2,9 @@
 
 <pre>
 ben pham
-├── live<!-- live:start --> — Dec 30, 10:06 pm
-│   ├── now playing ♫: nothing, last was <a href="https://open.spotify.com/track/0SiywuOBRcynK0uKGWdCnn">Bad Romance, Lady Gaga</a><!-- song 2026-12-31T06:06:11+00:00 -->
-│   └── monterey tide: turning, 2.7 ft<!-- tide 2026-12-31T06:00:00+00:00 -->
+├── live<!-- live:start --> — Dec 30, 10:26 pm
+│   ├── now playing ♫: nothing, last was <a href="https://open.spotify.com/track/3vKaJ5bmntN1zgcAE8jweF">Froggy Went A Courtin&#x27; - Intro, Ella Langley</a><!-- song 2026-12-31T06:26:04+00:00 -->
+│   └── monterey tide: turning, 2.8 ft<!-- tide 2026-12-31T06:18:00+00:00 -->
 <!-- live:end -->├── now
 │   ├── dyson-style task lamp + robot arm, in simulation (ref: <a href="https://github.com/stevenbennett/Open-Task-Light">Open Task Light</a>)
 │   ├── <a href="https://github.com/benpham3206/tesla-semi-sim">tesla-semi-sim</a> — browser game: couple, drive, dock
