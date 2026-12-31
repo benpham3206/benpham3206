@@ -2,9 +2,9 @@
 
 <pre>
 ben pham
-├── live<!-- live:start --> — Dec 31, 3:40 am
-│   ├── now playing ♫: nothing, last was <a href="https://open.spotify.com/track/5PvLNQRNRj61y3CU4SFIY4">NEON, A2O LITE</a><!-- song 2026-12-31T11:40:20+00:00 -->
-│   └── monterey tide: rising, 6.6 ft<!-- tide 2026-12-31T11:30:00+00:00 -->
+├── live<!-- live:start --> — Dec 31, 4:00 am
+│   ├── now playing ♫: nothing, last was <a href="https://open.spotify.com/track/5PvLNQRNRj61y3CU4SFIY4">NEON, A2O LITE</a><!-- song 2026-12-31T12:00:52+00:00 -->
+│   └── monterey tide: rising, 6.7 ft<!-- tide 2026-12-31T11:54:00+00:00 -->
 <!-- live:end -->├── now
 │   ├── dyson-style task lamp + robot arm, in simulation (ref: <a href="https://github.com/stevenbennett/Open-Task-Light">Open Task Light</a>)
 │   ├── <a href="https://github.com/benpham3206/tesla-semi-sim">tesla-semi-sim</a> — browser game: couple, drive, dock
