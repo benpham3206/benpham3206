@@ -2,9 +2,9 @@
 
 <pre>
 ben pham
-├── live<!-- live:start --> — Dec 30, 11:16 pm
-│   ├── now playing ♫: <a href="https://open.spotify.com/track/1IqF5PUDUnaykHLs0RWbDO">Time Moves Slow, BADBADNOTGOOD</a><!-- song 2026-12-31T07:16:18+00:00 -->
-│   └── monterey tide: rising, 2.9 ft<!-- tide 2026-12-31T07:06:00+00:00 -->
+├── live<!-- live:start --> — Dec 30, 11:26 pm
+│   ├── now playing ♫: <a href="https://open.spotify.com/track/7IVukH71OXfAu3KudrrizN">Japanese Denim, Daniel Caesar</a><!-- song 2026-12-31T07:26:11+00:00 -->
+│   └── monterey tide: rising, 3.2 ft<!-- tide 2026-12-31T07:18:00+00:00 -->
 <!-- live:end -->├── now
 │   ├── dyson-style task lamp + robot arm, in simulation (ref: <a href="https://github.com/stevenbennett/Open-Task-Light">Open Task Light</a>)
 │   ├── <a href="https://github.com/benpham3206/tesla-semi-sim">tesla-semi-sim</a> — browser game: couple, drive, dock
