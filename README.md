@@ -2,8 +2,8 @@
 
 <pre>
 ben pham
-├── live<!-- live:start --> — Dec 30, 9:25 pm
-│   ├── now playing ♫: nothing, last was <a href="https://open.spotify.com/track/2Rvhjn78vg0rnuBHCdtz9P">Why Georgia - Live at the Nokia Theatre, Los Angeles, CA -…</a><!-- song 2026-12-31T05:25:50+00:00 -->
+├── live<!-- live:start --> — Dec 30, 9:36 pm
+│   ├── now playing ♫: <a href="https://open.spotify.com/track/6I9VzXrHxO9rA9A5euc8Ak">Toxic, Britney Spears</a><!-- song 2026-12-31T05:36:01+00:00 -->
 │   └── monterey tide: falling, 2.6 ft<!-- tide 2026-12-31T05:18:00+00:00 -->
 <!-- live:end -->├── now
 │   ├── dyson-style task lamp + robot arm, in simulation (ref: <a href="https://github.com/stevenbennett/Open-Task-Light">Open Task Light</a>)
