@@ -2,9 +2,9 @@
 
 <pre>
 ben pham
-├── live<!-- live:start --> — Dec 30, 6:55 pm
-│   ├── now playing ♫: nothing, last was <a href="https://open.spotify.com/track/6I9VzXrHxO9rA9A5euc8Ak">Toxic, Britney Spears</a><!-- song 2026-12-31T02:55:23+00:00 -->
-│   └── monterey tide: falling, 4.0 ft<!-- tide 2026-12-31T02:18:00+00:00 -->
+├── live<!-- live:start --> — Dec 30, 7:05 pm
+│   ├── now playing ♫: nothing, last was <a href="https://open.spotify.com/track/6I9VzXrHxO9rA9A5euc8Ak">Toxic, Britney Spears</a><!-- song 2026-12-31T03:05:26+00:00 -->
+│   └── monterey tide: falling, 3.6 ft<!-- tide 2026-12-31T03:00:00+00:00 -->
 <!-- live:end -->├── now
 │   ├── dyson-style task lamp + robot arm, in simulation (ref: <a href="https://github.com/stevenbennett/Open-Task-Light">Open Task Light</a>)
 │   ├── <a href="https://github.com/benpham3206/tesla-semi-sim">tesla-semi-sim</a> — browser game: couple, drive, dock
