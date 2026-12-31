@@ -2,9 +2,9 @@
 
 <pre>
 ben pham
-├── live<!-- live:start --> — Dec 30, 7:15 pm
-│   ├── now playing ♫: nothing, last was <a href="https://open.spotify.com/track/1KA2JLeMi0Mo3hjO0442re">SUPERPOSITION (feat. John Mayer), Daniel Caesar</a><!-- song 2026-12-31T03:15:28+00:00 -->
-│   └── monterey tide: falling, 3.6 ft<!-- tide 2026-12-31T03:06:00+00:00 -->
+├── live<!-- live:start --> — Dec 30, 7:25 pm
+│   ├── now playing ♫: nothing, last was <a href="https://open.spotify.com/track/1KA2JLeMi0Mo3hjO0442re">SUPERPOSITION (feat. John Mayer), Daniel Caesar</a><!-- song 2026-12-31T03:25:28+00:00 -->
+│   └── monterey tide: falling, 3.4 ft<!-- tide 2026-12-31T03:18:00+00:00 -->
 <!-- live:end -->├── now
 │   ├── dyson-style task lamp + robot arm, in simulation (ref: <a href="https://github.com/stevenbennett/Open-Task-Light">Open Task Light</a>)
 │   ├── <a href="https://github.com/benpham3206/tesla-semi-sim">tesla-semi-sim</a> — browser game: couple, drive, dock
