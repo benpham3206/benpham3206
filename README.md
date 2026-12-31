@@ -2,8 +2,8 @@
 
 <pre>
 ben pham
-├── live<!-- live:start --> — Dec 30, 5:25 pm
-│   ├── now playing ♫: <a href="https://open.spotify.com/track/41sGGCCoHI2GLV9qadX80A">Baby Come Back, Player</a><!-- song 2026-12-31T01:25:24+00:00 -->
+├── live<!-- live:start --> — Dec 30, 5:35 pm
+│   ├── now playing ♫: <a href="https://open.spotify.com/track/2zOmS55knKWSgScYPTNmGQ">Sports car, Tate McRae</a><!-- song 2026-12-31T01:35:08+00:00 -->
 │   └── monterey tide: falling, 4.5 ft<!-- tide 2026-12-31T01:18:00+00:00 -->
 <!-- live:end -->├── now
 │   ├── dyson-style task lamp + robot arm, in simulation (ref: <a href="https://github.com/stevenbennett/Open-Task-Light">Open Task Light</a>)
