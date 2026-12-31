@@ -2,9 +2,9 @@
 
 <pre>
 ben pham
-├── live<!-- live:start --> — Dec 30, 8:05 pm
-│   ├── now playing ♫: <a href="https://open.spotify.com/track/285hMzLhJwHVLe9QT9qilk">Breakeven, The Script</a><!-- song 2026-12-31T04:05:37+00:00 -->
-│   └── monterey tide: falling, 3.0 ft<!-- tide 2026-12-31T04:00:00+00:00 -->
+├── live<!-- live:start --> — Dec 30, 8:15 pm
+│   ├── now playing ♫: <a href="https://open.spotify.com/track/05nNwJQSvfjaAmJRcjWJKy">Out of Time (feat. Bea Miller), Zedd</a><!-- song 2026-12-31T04:15:39+00:00 -->
+│   └── monterey tide: falling, 3.0 ft<!-- tide 2026-12-31T04:06:00+00:00 -->
 <!-- live:end -->├── now
 │   ├── dyson-style task lamp + robot arm, in simulation (ref: <a href="https://github.com/stevenbennett/Open-Task-Light">Open Task Light</a>)
 │   ├── <a href="https://github.com/benpham3206/tesla-semi-sim">tesla-semi-sim</a> — browser game: couple, drive, dock
