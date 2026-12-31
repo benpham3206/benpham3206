@@ -2,8 +2,8 @@
 
 <pre>
 ben pham
-├── live<!-- live:start --> — Dec 30, 6:35 pm
-│   ├── now playing ♫: <a href="https://open.spotify.com/track/3vkQ5DAB1qQMYO4Mr9zJN6">Gimme! Gimme! Gimme! (A Man After Midnight), ABBA</a><!-- song 2026-12-31T02:35:19+00:00 -->
+├── live<!-- live:start --> — Dec 30, 6:45 pm
+│   ├── now playing ♫: <a href="https://open.spotify.com/track/2Y2q7PkD7lvuWr8YaZfWuv">Rich Girl, Gwen Stefani</a><!-- song 2026-12-31T02:45:34+00:00 -->
 │   └── monterey tide: falling, 4.0 ft<!-- tide 2026-12-31T02:18:00+00:00 -->
 <!-- live:end -->├── now
 │   ├── dyson-style task lamp + robot arm, in simulation (ref: <a href="https://github.com/stevenbennett/Open-Task-Light">Open Task Light</a>)
