@@ -2,9 +2,9 @@
 
 <pre>
 ben pham
-├── live<!-- live:start --> — Dec 31, 10:39 pm
-│   ├── now playing ♫: nothing, last was <a href="https://open.spotify.com/track/3qYj9jN4Rg5v0JYeJKlKlK">Is There Really No Happiness? - Joey Valence Remix, Porter…</a><!-- song 2027-01-01T06:39:17+00:00 -->
-│   └── monterey tide: turning, 3.3 ft<!-- tide 2027-01-01T06:30:00+00:00 -->
+├── live<!-- live:start --> — Dec 31, 10:49 pm
+│   ├── now playing ♫: <a href="https://open.spotify.com/track/2zOmS55knKWSgScYPTNmGQ">Sports car, Tate McRae</a><!-- song 2027-01-01T06:49:36+00:00 -->
+│   └── monterey tide: turning, 3.4 ft<!-- tide 2027-01-01T06:42:00+00:00 -->
 <!-- live:end -->├── now
 │   ├── dyson-style task lamp + robot arm, in simulation (ref: <a href="https://github.com/stevenbennett/Open-Task-Light">Open Task Light</a>)
 │   ├── <a href="https://github.com/benpham3206/tesla-semi-sim">tesla-semi-sim</a> — browser game: couple, drive, dock
