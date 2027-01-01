@@ -2,9 +2,9 @@
 
 <pre>
 ben pham
-├── live<!-- live:start --> — Jan 1, 1:29 am
-│   ├── now playing ♫: <a href="https://open.spotify.com/track/4KW1lqgSr8TKrvBII0Brf8">Father Stretch My Hands Pt. 1, Kanye West</a><!-- song 2027-01-01T09:29:29+00:00 -->
-│   └── monterey tide: rising, 4.7 ft<!-- tide 2027-01-01T09:12:00+00:00 -->
+├── live<!-- live:start --> — Jan 1, 1:39 am
+│   ├── now playing ♫: <a href="https://open.spotify.com/track/2koEyfc3Z5ZsoZyHkXlF50">fake it til you make it - day 42, Ethan French</a><!-- song 2027-01-01T09:39:45+00:00 -->
+│   └── monterey tide: rising, 4.8 ft<!-- tide 2027-01-01T09:30:00+00:00 -->
 <!-- live:end -->├── now
 │   ├── dyson-style task lamp + robot arm, in simulation (ref: <a href="https://github.com/stevenbennett/Open-Task-Light">Open Task Light</a>)
 │   ├── <a href="https://github.com/benpham3206/tesla-semi-sim">tesla-semi-sim</a> — browser game: couple, drive, dock
