@@ -2,9 +2,9 @@
 
 <pre>
 ben pham
-├── live<!-- live:start --> — Jan 1, 12:59 am
-│   ├── now playing ♫: <a href="https://open.spotify.com/track/5KRZyLrvOMq8ASpUNrKNYx">Say What You Want, Ethan French</a><!-- song 2027-01-01T08:59:33+00:00 -->
-│   └── monterey tide: rising, 4.4 ft<!-- tide 2027-01-01T08:54:00+00:00 -->
+├── live<!-- live:start --> — Jan 1, 1:09 am
+│   ├── now playing ♫: <a href="https://open.spotify.com/track/4VywXu6umkIQ2OS0m1I79y">Better Together, Jack Johnson</a><!-- song 2027-01-01T09:09:25+00:00 -->
+│   └── monterey tide: rising, 4.5 ft<!-- tide 2027-01-01T09:00:00+00:00 -->
 <!-- live:end -->├── now
 │   ├── dyson-style task lamp + robot arm, in simulation (ref: <a href="https://github.com/stevenbennett/Open-Task-Light">Open Task Light</a>)
 │   ├── <a href="https://github.com/benpham3206/tesla-semi-sim">tesla-semi-sim</a> — browser game: couple, drive, dock
