@@ -2,8 +2,8 @@
 
 <pre>
 ben pham
-├── live<!-- live:start --> — Jan 1, 1:19 am
-│   ├── now playing ♫: <a href="https://open.spotify.com/track/4tGbZjNFJLPTtw5CAwRjUP">soulless, sosocamo</a><!-- song 2027-01-01T09:19:27+00:00 -->
+├── live<!-- live:start --> — Jan 1, 1:29 am
+│   ├── now playing ♫: <a href="https://open.spotify.com/track/4KW1lqgSr8TKrvBII0Brf8">Father Stretch My Hands Pt. 1, Kanye West</a><!-- song 2027-01-01T09:29:29+00:00 -->
 │   └── monterey tide: rising, 4.7 ft<!-- tide 2027-01-01T09:12:00+00:00 -->
 <!-- live:end -->├── now
 │   ├── dyson-style task lamp + robot arm, in simulation (ref: <a href="https://github.com/stevenbennett/Open-Task-Light">Open Task Light</a>)
