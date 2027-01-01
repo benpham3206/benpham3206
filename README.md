@@ -2,9 +2,9 @@
 
 <pre>
 ben pham
-├── live<!-- live:start --> — Dec 31, 11:49 pm
-│   ├── now playing ♫: nothing, last was <a href="https://open.spotify.com/track/2O9bMJticxbQ8FH3NiQ7Xh">Catch Catch, YENA</a><!-- song 2027-01-01T07:49:30+00:00 -->
-│   └── monterey tide: rising, 3.7 ft<!-- tide 2027-01-01T07:42:00+00:00 -->
+├── live<!-- live:start --> — Dec 31, 11:59 pm
+│   ├── now playing ♫: <a href="https://open.spotify.com/track/2S4N7RYlhHr1vWadDaleuJ">Burnt Rice (feat. Yung GEMMY), Shawn Wasabi</a><!-- song 2027-01-01T07:59:32+00:00 -->
+│   └── monterey tide: rising, 3.8 ft<!-- tide 2027-01-01T07:54:00+00:00 -->
 <!-- live:end -->├── now
 │   ├── dyson-style task lamp + robot arm, in simulation (ref: <a href="https://github.com/stevenbennett/Open-Task-Light">Open Task Light</a>)
 │   ├── <a href="https://github.com/benpham3206/tesla-semi-sim">tesla-semi-sim</a> — browser game: couple, drive, dock
