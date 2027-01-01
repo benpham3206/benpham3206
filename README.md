@@ -2,9 +2,9 @@
 
 <pre>
 ben pham
-├── live<!-- live:start --> — Jan 1, 12:49 am
-│   ├── now playing ♫: <a href="https://open.spotify.com/track/5brYKTgX2J3dZgu8dwjJfb">reckless and arranged - day 56, Ethan French</a><!-- song 2027-01-01T08:49:21+00:00 -->
-│   └── monterey tide: rising, 4.3 ft<!-- tide 2027-01-01T08:42:00+00:00 -->
+├── live<!-- live:start --> — Jan 1, 12:53 am
+│   ├── now playing ♫: <a href="https://open.spotify.com/track/7IVukH71OXfAu3KudrrizN">Japanese Denim, Daniel Caesar</a><!-- song 2027-01-01T08:53:44+00:00 -->
+│   └── monterey tide: rising, 4.2 ft<!-- tide 2027-01-01T08:48:00+00:00 -->
 <!-- live:end -->├── now
 │   ├── dyson-style task lamp + robot arm, in simulation (ref: <a href="https://github.com/stevenbennett/Open-Task-Light">Open Task Light</a>)
 │   ├── <a href="https://github.com/benpham3206/tesla-semi-sim">tesla-semi-sim</a> — browser game: couple, drive, dock
