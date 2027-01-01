@@ -2,8 +2,8 @@
 
 <pre>
 ben pham
-├── live<!-- live:start --> — Jan 1, 2:24 pm
-│   ├── now playing ♫: nothing, last was <a href="https://open.spotify.com/track/1Uk3UZEQzyn1Z2Kb7QkuWR">Despicable Me, Pharrell Williams</a><!-- song 2027-01-01T22:24:48+00:00 -->
+├── live<!-- live:start --> — Jan 1, 2:34 pm
+│   ├── now playing ♫: <a href="https://open.spotify.com/track/6AYEdM1tM0txlrzDlyH6MU">Deja Vu, Dreamcatcher</a><!-- song 2027-01-01T22:34:46+00:00 -->
 │   └── monterey tide: rising, 2.5 ft<!-- tide 2027-01-01T22:18:00+00:00 -->
 <!-- live:end -->├── now
 │   ├── dyson-style task lamp + robot arm, in simulation (ref: <a href="https://github.com/stevenbennett/Open-Task-Light">Open Task Light</a>)
