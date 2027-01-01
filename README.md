@@ -2,9 +2,9 @@
 
 <pre>
 ben pham
-├── live<!-- live:start --> — Jan 1, 2:14 pm
-│   ├── now playing ♫: <a href="https://open.spotify.com/track/5iJfzXKvQXlYOBtEQhEmpA">Tokyo Drift (Fast &amp; Furious) - From &quot;The Fast And The Furio…</a><!-- song 2027-01-01T22:14:29+00:00 -->
-│   └── monterey tide: rising, 2.5 ft<!-- tide 2027-01-01T22:06:00+00:00 -->
+├── live<!-- live:start --> — Jan 1, 2:24 pm
+│   ├── now playing ♫: nothing, last was <a href="https://open.spotify.com/track/1Uk3UZEQzyn1Z2Kb7QkuWR">Despicable Me, Pharrell Williams</a><!-- song 2027-01-01T22:24:48+00:00 -->
+│   └── monterey tide: rising, 2.5 ft<!-- tide 2027-01-01T22:18:00+00:00 -->
 <!-- live:end -->├── now
 │   ├── dyson-style task lamp + robot arm, in simulation (ref: <a href="https://github.com/stevenbennett/Open-Task-Light">Open Task Light</a>)
 │   ├── <a href="https://github.com/benpham3206/tesla-semi-sim">tesla-semi-sim</a> — browser game: couple, drive, dock
