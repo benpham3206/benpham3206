@@ -2,9 +2,9 @@
 
 <pre>
 ben pham
-├── live<!-- live:start --> — Jan 1, 3:04 pm
-│   ├── now playing ♫: <a href="https://open.spotify.com/track/38umMmZQdeoOG7Zojor4g3">ANGOSTURA, keshi</a><!-- song 2027-01-01T23:04:39+00:00 -->
-│   └── monterey tide: rising, 2.8 ft<!-- tide 2027-01-01T22:54:00+00:00 -->
+├── live<!-- live:start --> — Jan 1, 3:14 pm
+│   ├── now playing ♫: <a href="https://open.spotify.com/track/0KZi2EIPlUGzm75Mcp9MGo">VOGUE (feat. Tame Impala &amp; FKA Twigs), Don Toliver</a><!-- song 2027-01-01T23:14:40+00:00 -->
+│   └── monterey tide: rising, 3.0 ft<!-- tide 2027-01-01T23:06:00+00:00 -->
 <!-- live:end -->├── now
 │   ├── dyson-style task lamp + robot arm, in simulation (ref: <a href="https://github.com/stevenbennett/Open-Task-Light">Open Task Light</a>)
 │   ├── <a href="https://github.com/benpham3206/tesla-semi-sim">tesla-semi-sim</a> — browser game: couple, drive, dock
