@@ -2,10 +2,7 @@
 
 <pre>
 ben pham
-├── live<!-- live:start --> — Jan 1, 4:14 pm
-│   ├── now playing ♫: <a href="https://open.spotify.com/track/6Dk5fHTvH897XrVzCO64Mx">What You Won&#x27;t Do for Love, Bobby Caldwell</a><!-- song 2027-01-02T00:14:51+00:00 -->
-│   └── monterey tide: rising, 3.5 ft<!-- tide 2027-01-02T00:06:00+00:00 -->
-<!-- live:end -->├── now
+├── now
 │   ├── dyson-style task lamp + robot arm, in simulation (ref: <a href="https://github.com/stevenbennett/Open-Task-Light">Open Task Light</a>)
 │   ├── <a href="https://github.com/benpham3206/tesla-semi-sim">tesla-semi-sim</a> — browser game: couple, drive, dock
 │   ├── <a href="https://github.com/benpham3206/live-stems">live-stems</a> — live stem splitter for any Mac app
