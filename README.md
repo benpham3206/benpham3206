@@ -2,9 +2,9 @@
 
 <pre>
 ben pham
-├── live<!-- live:start --> — Jan 1, 4:04 pm
-│   ├── now playing ♫: <a href="https://open.spotify.com/track/6I9VzXrHxO9rA9A5euc8Ak">Toxic, Britney Spears</a><!-- song 2027-01-02T00:04:49+00:00 -->
-│   └── monterey tide: rising, 3.4 ft<!-- tide 2027-01-02T00:00:00+00:00 -->
+├── live<!-- live:start --> — Jan 1, 4:14 pm
+│   ├── now playing ♫: <a href="https://open.spotify.com/track/6Dk5fHTvH897XrVzCO64Mx">What You Won&#x27;t Do for Love, Bobby Caldwell</a><!-- song 2027-01-02T00:14:51+00:00 -->
+│   └── monterey tide: rising, 3.5 ft<!-- tide 2027-01-02T00:06:00+00:00 -->
 <!-- live:end -->├── now
 │   ├── dyson-style task lamp + robot arm, in simulation (ref: <a href="https://github.com/stevenbennett/Open-Task-Light">Open Task Light</a>)
 │   ├── <a href="https://github.com/benpham3206/tesla-semi-sim">tesla-semi-sim</a> — browser game: couple, drive, dock
